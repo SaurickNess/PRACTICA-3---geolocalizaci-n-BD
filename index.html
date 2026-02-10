@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>PRACTICA 3 - geolocalización + BD</title>
+  <style>
+    body { font-family: 'Gamja Flower', system-ui, Arial, sans-serif; margin: 24px; }
+    .row { display: flex; gap: 12px; flex-wrap: wrap; align-items: center; }
+    button { padding: 10px 14px; cursor: pointer; }
+    .card { border: 1px solid #c01414; border-radius: 10px; padding: 12px; width: 280px; background-color: #f7f7f7; }
+    .muted { color: #555; }
+    .grid { margin-top: 14px; display: grid; gap: 12px; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); }
+    .pill { display: inline-block; padding: 3px 8px; border: 1px solid #ddd; border-radius: 999px; font-size: 12px; }
+    pre { background: #f7f7f7; padding: 10px; border-radius: 10px; }
+  </style>
+</head>
+<body>
+  <h1>PRACTICA 3 - geolocalización + BD</h1>
+
+  <div class="row">
+    <button id="btn">Obtener ubicación y cargar usuarios</button>
+    <span class="pill" id="status">Listo</span>
+  </div>
+
+  <pre id="out">Presiona el botón para iniciar.</pre>
+
+  <h2>Usuarios disponibles (simulado)</h2>
+  <div class="grid" id="users"></div>
+
+  <script src="app.js"></script>
+</body>
+</html>
